@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    読み上げのアプリ（タスクトレイに常駐）。Pyokomin の発言を、レーンごとの声で読む。
+    読み上げ先: VOICEVOX と同じ口のエンジン・COEIROINK・棒読みちゃん・Windows の声（追加の部品なし）
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Pyokomin.Speech</RootNamespace>
+    <AssemblyName>Pyokomin.Speech</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pyokomin.Tray\Pyokomin.Tray.csproj" />
+    <ProjectReference Include="..\Pyokomin.Triggers\Pyokomin.Triggers.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Pyokomin.Speech.Tests" />
+  </ItemGroup>
+</Project>

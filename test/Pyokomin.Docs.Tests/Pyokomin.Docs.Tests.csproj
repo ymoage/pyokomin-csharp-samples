@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 解説（docs/*.md）の中の型名・関数名・ファイルの道が、本当にあるかを見る網 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.2.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Pyokomin.Sounds\Pyokomin.Sounds.csproj" />
+    <ProjectReference Include="..\..\src\Pyokomin.Speech\Pyokomin.Speech.csproj" />
+    <ProjectReference Include="..\..\tools\FakeServer\FakeServer.csproj" />
+  </ItemGroup>
+</Project>

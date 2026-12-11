@@ -1,0 +1,10 @@
+<Project>
+  <!-- 全部のプロジェクトに共通の設定。警告は誤りとして扱う（組み立てで警告 0 を守る） -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+</Project>

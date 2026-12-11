@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    常駐の土台（読み上げと効果音のアプリが使う）: タスクトレイ・設定の窓の枠・鍵の保管（DPAPI）・設定の保存・二重起動の防ぎ・記録。
+    Windows Forms だけで書く（WPF や外の UI の部品は使わない）。外の部品は使わない
+    （DPAPI の ProtectedData は Windows Forms の .NET に入っている。NuGet で足すと「要らない参照」の警告 NU1510 になる）
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Pyokomin.Tray</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pyokomin.Client\Pyokomin.Client.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Pyokomin.Tray.Tests" />
+  </ItemGroup>
+</Project>

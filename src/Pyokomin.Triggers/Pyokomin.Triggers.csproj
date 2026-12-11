@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    きっかけの仕組み（解説 docs/triggers.md）: 届いたイベントとプロパティの変化から、対応表の行を1つ決める。
+    画面も音も知らない（Windows にも縛らない）。外部アプリを作るときに、いちばんそのまま写して使える所
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Pyokomin.Triggers</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pyokomin.Client\Pyokomin.Client.csproj" />
+  </ItemGroup>
+</Project>

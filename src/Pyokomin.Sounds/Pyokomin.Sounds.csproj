@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    効果音のアプリ（タスクトレイに常駐）。Pyokomin の出来事で、対応表の音を鳴らす。
+    音を鳴らすのは Windows の MediaPlayer（wav・mp3・追加の部品なし）
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Pyokomin.Sounds</RootNamespace>
+    <AssemblyName>Pyokomin.Sounds</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pyokomin.Tray\Pyokomin.Tray.csproj" />
+    <ProjectReference Include="..\Pyokomin.Triggers\Pyokomin.Triggers.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Pyokomin.Sounds.Tests" />
+  </ItemGroup>
+</Project>

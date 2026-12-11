@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- つなぐ部品。画面を知らず、Windows にも縛らない。.NET に入っている物（ClientWebSocket・System.Text.Json・HMACSHA256）だけを使う -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Pyokomin.Client</RootNamespace>
+  </PropertyGroup>
+</Project>

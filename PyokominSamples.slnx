@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pyokomin.Client/Pyokomin.Client.csproj" />
+    <Project Path="src/Pyokomin.Triggers/Pyokomin.Triggers.csproj" />
+    <Project Path="src/Pyokomin.Tray/Pyokomin.Tray.csproj" />
+    <Project Path="src/Pyokomin.Sounds/Pyokomin.Sounds.csproj" />
+    <Project Path="src/Pyokomin.Speech/Pyokomin.Speech.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Pyokomin.Client.Tests/Pyokomin.Client.Tests.csproj" />
+    <Project Path="test/Pyokomin.Triggers.Tests/Pyokomin.Triggers.Tests.csproj" />
+    <Project Path="test/Pyokomin.Tray.Tests/Pyokomin.Tray.Tests.csproj" />
+    <Project Path="test/Pyokomin.Sounds.Tests/Pyokomin.Sounds.Tests.csproj" />
+    <Project Path="test/Pyokomin.Speech.Tests/Pyokomin.Speech.Tests.csproj" />
+    <Project Path="test/Pyokomin.Docs.Tests/Pyokomin.Docs.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/FakeServer/FakeServer.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+    <File Path="README.md" />
+    <File Path="docs/README.md" />
+    <File Path="docs/architecture.md" />
+    <File Path="docs/events-and-properties.md" />
+    <File Path="docs/client.md" />
+    <File Path="docs/triggers.md" />
+    <File Path="docs/tray.md" />
+    <File Path="docs/sounds.md" />
+    <File Path="docs/speech.md" />
+    <File Path="docs/testing.md" />
+    <File Path="docs/start-your-app.md" />
+  </Folder>
+</Solution>
