@@ -17,7 +17,7 @@ Visual Studio が無くても、組んだ物を展開すれば使えます。
 
 zip は、リポジトリの一番上で `.\scripts\publish.ps1` を流すと `dist` にできます（.NET SDK 10 が要ります。.NET の実行環境は含めない形です）。
 
-> 仕様書（Pyokomin の「イベントとプロパティ」の仕様書 v1）は、Pyokomin のサイトの開発者向けのページで読めます。
+> 仕様書（Pyokomin の「イベントとプロパティ」の仕様書 v1）は、[Pyokomin のサイトの開発者向けのページ](https://pyokomin.com/developers/)で読めます。
 
 ## 開きかた
 
